@@ -24,3 +24,6 @@ Menyusun tabel skenario (Normal, Alternative, Akhir) per use case dari diagram P
 Mengubah skenario menjadi activity diagram dengan swimlane, decision, merge, serta fork dan join.
 
 ## Pertemuan 6 — Assesment
+
+## Pertemuan 7 — Activity Diagram
+SEQUENCE DIAGRAM: INTERAKSI OBJEK BERDASARKAN SKENARIO DAN KANDIDAT CLASS

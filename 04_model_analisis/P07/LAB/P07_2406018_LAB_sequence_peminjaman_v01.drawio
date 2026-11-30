@@ -1,0 +1,214 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Halaman-1" id="XsHWw4X3LrL0c8PD8kVo">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="dogE4XahOQLUgV1MuYR9-55" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=0;collapsible=0;width=50;height=30;" value="alt" vertex="1">
+          <mxGeometry height="135.66" width="290" x="210" y="-1035.66" as="geometry" />
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-56" parent="1" style="text;html=1;container=0;" value="[isian lengkap]" vertex="1">
+          <mxGeometry height="20" width="100" x="240" y="-1035.6609638554219" as="geometry">
+            <mxPoint x="60" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-57" parent="1" style="line;strokeWidth=1;dashed=1;labelPosition=center;verticalLabelPosition=bottom;align=left;verticalAlign=top;spacingLeft=20;spacingTop=15;html=1;whiteSpace=wrap;labelPerimeter=1;container=0;" value="" vertex="1">
+          <mxGeometry height="11.57" width="290" x="210" y="-995.4" as="geometry" />
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-58" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;container=0;" value="&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;[isian tidak lengkap]&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;menampilkan pesan pengisian&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;belum&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;lengkap;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;diminta melengkapi isian&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="34.69879518072289" width="210" x="255" y="-968.697108433735" as="geometry" />
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-43" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=0;collapsible=0;width=50;height=30;" value="alt" vertex="1">
+          <mxGeometry height="120.24" width="290" x="210" y="-1320.24" as="geometry" />
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-39" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=0;collapsible=0;width=50;" value="Ref" vertex="1">
+          <mxGeometry height="78.0722891566265" width="260" x="400" y="-1409.879518072289" as="geometry" />
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-14" edge="1" parent="1" source="dogE4XahOQLUgV1MuYR9-1" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=block;endFill=0;" target="dogE4XahOQLUgV1MuYR9-19" value="">
+          <mxGeometry relative="1" x="0.0219" as="geometry">
+            <Array as="points">
+              <mxPoint x="352.25" y="-1424.3373493975903" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-15" connectable="0" parent="dogE4XahOQLUgV1MuYR9-14" style="edgeLabel;html=1;align=left;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;container=0;" value="1.&amp;nbsp; memilih peralatan yang&lt;div&gt;akan dipinjam&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.5815" as="geometry">
+            <mxPoint x="-32" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#ffe6cc;strokeColor=#d79b00;" value="Peminjam" vertex="1">
+          <mxGeometry height="1190" width="100" x="200" y="-1540" as="geometry" />
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Sistem Peminjaman" vertex="1">
+          <mxGeometry height="1190" width="100" x="410" y="-1540" as="geometry" />
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-9" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Peminjam" vertex="1">
+          <mxGeometry height="1180" width="100" x="630" y="-1540" as="geometry" />
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-10" parent="dogE4XahOQLUgV1MuYR9-9" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" value="" vertex="1">
+          <mxGeometry height="63.614457831325296" width="10" x="45" y="699.9983132530119" as="geometry" />
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-11" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Peralatan" vertex="1">
+          <mxGeometry height="1180" width="100" x="850" y="-1540" as="geometry" />
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-17" edge="1" parent="1" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=block;endFill=0;" target="dogE4XahOQLUgV1MuYR9-11" value="">
+          <mxGeometry relative="1" x="-0.5207" as="geometry">
+            <Array as="points">
+              <mxPoint x="682.5" y="-1366.5060240963855" />
+            </Array>
+            <mxPoint x="465.5" y="-1366.5060240963855" as="sourcePoint" />
+            <mxPoint x="675.5" y="-1366.5060240963855" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-18" connectable="0" parent="dogE4XahOQLUgV1MuYR9-17" style="edgeLabel;html=1;align=left;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;container=0;" value="2. Periksa ketersediaan()" vertex="1">
+          <mxGeometry relative="1" x="-0.8065" as="geometry">
+            <mxPoint x="-32" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-20" edge="1" parent="1" source="dogE4XahOQLUgV1MuYR9-1" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=block;endFill=1;" target="dogE4XahOQLUgV1MuYR9-19" value="">
+          <mxGeometry relative="1" x="0.0244" as="geometry">
+            <Array as="points">
+              <mxPoint x="352.25" y="-1123.6144578313256" />
+            </Array>
+            <mxPoint x="250" y="-1158.3132530120483" as="sourcePoint" />
+            <mxPoint x="455" y="-1158.3132530120483" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-21" connectable="0" parent="dogE4XahOQLUgV1MuYR9-20" style="edgeLabel;html=1;align=left;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;container=0;" value="3. mengisi tanggal pinjam, tanggal&lt;div&gt;rencana kembali, dan keperluan&lt;/div&gt;&lt;div&gt;peminjam.&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.5805" as="geometry">
+            <mxPoint x="-23" y="-24" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-24" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=block;endFill=1;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="490" y="-1090.0722891566265" />
+              <mxPoint x="490" y="-1066.9397590361446" />
+            </Array>
+            <mxPoint x="465" y="-1090.0722891566265" as="sourcePoint" />
+            <mxPoint x="465" y="-1066.9397590361446" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-25" connectable="0" parent="dogE4XahOQLUgV1MuYR9-24" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;container=0;" value="4. memeriksa kelengkapan isian" vertex="1">
+          <mxGeometry relative="1" x="-0.1143" y="1" as="geometry">
+            <mxPoint x="88" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-27" edge="1" parent="1" source="dogE4XahOQLUgV1MuYR9-19" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;" target="dogE4XahOQLUgV1MuYR9-1" value="">
+          <mxGeometry relative="1" x="0.0024" as="geometry">
+            <Array as="points">
+              <mxPoint x="352.2499999999999" y="-1000.0006024096388" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-28" connectable="0" parent="dogE4XahOQLUgV1MuYR9-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;container=0;" value="&lt;span style=&quot;text-align: left;&quot;&gt;5. menampilkan ringkasan pengajuan&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1775" y="1" as="geometry">
+            <mxPoint x="-15" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-29" edge="1" parent="1" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=block;endFill=0;" target="dogE4XahOQLUgV1MuYR9-10" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="570" y="-804.7228915662649" />
+            </Array>
+            <mxPoint x="465" y="-804.722891566265" as="sourcePoint" />
+            <mxPoint x="670" y="-804.722891566265" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-30" connectable="0" parent="dogE4XahOQLUgV1MuYR9-29" style="edgeLabel;html=1;align=left;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;container=0;" value="7. ajukan(): menyimpan pengajuan&lt;div&gt;dengan status menunggu keputusan&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.5905" as="geometry">
+            <mxPoint x="-32" y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-31" edge="1" parent="1" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=block;endFill=0;" value="">
+          <mxGeometry relative="1" x="0.0219" as="geometry">
+            <Array as="points">
+              <mxPoint x="352.5" y="-851.8104819277108" />
+            </Array>
+            <mxPoint x="250" y="-851.810481927711" as="sourcePoint" />
+            <mxPoint x="455" y="-851.810481927711" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-32" connectable="0" parent="dogE4XahOQLUgV1MuYR9-31" style="edgeLabel;html=1;align=left;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;container=0;" value="6. mengirim pengajuan" vertex="1">
+          <mxGeometry relative="1" x="-0.5815" as="geometry">
+            <mxPoint x="-32" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-35" edge="1" parent="1" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;" value="">
+          <mxGeometry relative="1" x="0.0024" as="geometry">
+            <Array as="points">
+              <mxPoint x="352.5" y="-715.5427710843375" />
+            </Array>
+            <mxPoint x="455" y="-715.5427710843375" as="sourcePoint" />
+            <mxPoint x="250" y="-715.5427710843375" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-36" connectable="0" parent="dogE4XahOQLUgV1MuYR9-35" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;container=0;" value="&lt;span style=&quot;text-align: left;&quot;&gt;8. menampilkan nomor pengajuan&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1775" y="1" as="geometry">
+            <mxPoint x="-21" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-44" parent="1" style="text;html=1;container=0;" value="[peralatan tersedia]" vertex="1">
+          <mxGeometry height="20" width="100" x="240" y="-1320.2409638554218" as="geometry">
+            <mxPoint x="60" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-45" parent="1" style="line;strokeWidth=1;dashed=1;labelPosition=center;verticalLabelPosition=bottom;align=left;verticalAlign=top;spacingLeft=20;spacingTop=15;html=1;whiteSpace=wrap;labelPerimeter=1;container=0;" value="" vertex="1">
+          <mxGeometry height="11.57" width="290" x="210" y="-1279.98" as="geometry" />
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;container=0;" value="&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;[peralatan tidak tersedia]&lt;/span&gt;&lt;div style=&quot;&quot;&gt;menampilkan pesan peralatan&lt;/div&gt;&lt;div style=&quot;&quot;&gt;tidak tersedia;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;pengajuan tidak dilanjutkan&lt;/div&gt;" vertex="1">
+          <mxGeometry height="34.69879518072289" width="210" x="270" y="-1253.277108433735" as="geometry" />
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-19" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" value="" vertex="1">
+          <mxGeometry height="1048.29" width="10" x="455" y="-1468.29" as="geometry" />
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-12" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" value="" vertex="1">
+          <mxGeometry height="46.265060240963855" width="10" x="895" y="-1389.6385542168675" as="geometry" />
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-60" edge="1" parent="1" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;" value="">
+          <mxGeometry relative="1" x="0.0024" as="geometry">
+            <Array as="points">
+              <mxPoint x="352.5" y="-914" />
+            </Array>
+            <mxPoint x="455" y="-914" as="sourcePoint" />
+            <mxPoint x="250" y="-914" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-62" edge="1" parent="1" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=block;endFill=1;" value="">
+          <mxGeometry relative="1" x="0.0244" as="geometry">
+            <Array as="points">
+              <mxPoint x="352.4999999999998" y="-570" />
+            </Array>
+            <mxPoint x="250" y="-570" as="sourcePoint" />
+            <mxPoint x="455" y="-570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-63" connectable="0" parent="dogE4XahOQLUgV1MuYR9-62" style="edgeLabel;html=1;align=left;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;container=0;" value="[mahasiswa memilih cetak]&lt;div&gt;9. memilih cetak bukti pengajuan&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.5805" as="geometry">
+            <mxPoint x="-23" y="-24" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-64" edge="1" parent="1" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;" value="">
+          <mxGeometry relative="1" x="0.0024" as="geometry">
+            <Array as="points">
+              <mxPoint x="352.5" y="-490.0027710843374" />
+            </Array>
+            <mxPoint x="455" y="-490.0027710843375" as="sourcePoint" />
+            <mxPoint x="250" y="-490.0027710843375" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-65" connectable="0" parent="dogE4XahOQLUgV1MuYR9-64" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;container=0;" value="&lt;span style=&quot;text-align: left;&quot;&gt;10. memilih bukti pengajuan&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;text-align: left;&quot;&gt;dengan nomor pengajuan&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1775" y="1" as="geometry">
+            <mxPoint x="-16" y="-21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-66" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=0;collapsible=0;width=50;height=30;" value="opt" vertex="1">
+          <mxGeometry height="160" width="550" x="210" y="-630" as="geometry" />
+        </mxCell>
+        <mxCell id="dogE4XahOQLUgV1MuYR9-67" parent="1" style="shape=note2;boundedLbl=1;whiteSpace=wrap;html=1;size=11;verticalAlign=top;align=center;" value="extension point: Bukti pengajuan tersedia" vertex="1">
+          <mxGeometry height="60" width="150" x="510" y="-550" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
